@@ -1,0 +1,1 @@
+Full stack application built with React, Tailwind, Node, PostgreSQL, and Express
